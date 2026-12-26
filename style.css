@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+    --accentColor: #3c129e;
+    --backgroundColor: #171717;
+}
+
+* {
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    background-color: var(--backgroundColor);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.header-btns {
+    display: flex;
+    gap: 2em;
+    font-size: 20px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.hero-left h1 {
+    font-weight: 600;
+    font-size: 48px;
+    margin-bottom: 0;
+}
+
+.hero-left p {
+    color: gray;
+    margin-top: 10px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.CV {
+    border-radius: 0;
+    border: none;
+    font-size: 14px;
+    padding: 0.8em 1.8em;
+    background-color: var(--accentColor);
+}
+
+.more {
+    border-radius: 0;
+    border: 1px solid white;
+    font-size: 14px;
+    padding: 0.8em 1.8em;
+    background-color: var(--backgroundColor);
+}
